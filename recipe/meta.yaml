@@ -19,24 +19,24 @@ build:
 
 requirements:
   host:
-    - pip
     - python {{ python_min }}
+    - pip
   run:
+    - python >={{ python_min }}
     - h5py
     - numpy
+    - opencv
     - packaging
     - pandas
+    - pyqt
     - pyqtgraph >=0.12.2
     - pystackreg
-    - python >={{ python_min }}
     - scikit-image
     - scikit-learn
     - scipy >=1.7
     - silx
     - tifffile
     - xraylarch >=0.9.57
-    - pyqt
-    - opencv
 
 test:
   requires:
